@@ -1,0 +1,9 @@
+scapy
+flask
+flask-socketio
+python-socketio
+eventlet
+sqlalchemy
+pandas
+scikit-learn
+joblib
